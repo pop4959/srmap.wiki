@@ -21,11 +21,9 @@ Local copies of map files can be found in:
 When testing your map files, you need to restart the game to see changes made to map files
 ## Simple Script
 
-```from srmap import level
-
-lvl = level.Level()
-
-lvl.save('map.sr')```
-
 This will save a blank map file with no tiles or actors.
 
+```
+from srmap import level
+lvl = level.Level()
+lvl.save('map.sr')```
