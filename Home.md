@@ -23,7 +23,7 @@ When testing your map files, you need to restart the game to see changes made to
 
 This will save a blank map file with no tiles or actors.
 
-```
+```py
 from srmap import level
 lvl = level.Level()
 lvl.save('map.sr')
