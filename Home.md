@@ -1,5 +1,3 @@
-# Home
-
 ## Description
 
 This is a library made in python for reading, editing and saving Speedrunners map files.
