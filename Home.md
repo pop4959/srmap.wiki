@@ -26,4 +26,5 @@ This will save a blank map file with no tiles or actors.
 ```
 from srmap import level
 lvl = level.Level()
-lvl.save('map.sr')```
+lvl.save('map.sr')
+```
