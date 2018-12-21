@@ -10,4 +10,4 @@ Specific `(x, y)` coordinates can be accessed and edited with a tuple index:
 
 ```lvl.tilemaps[index][(x, y)]```
 
-The list of tile IDs can be found [here](link)
+The list of tile IDs can be found [here](https://github.com/pop4959/srmap/blob/master/srmap/tilemap.py#L17-L33)
