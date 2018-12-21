@@ -16,7 +16,7 @@ Alternatively, you can download the source code and use it as normal. If you do 
 Local copies of map files can be found in:
 
 
-```C:\Program Files (x86)\Steam\userdata\[Your Steam 3 ID]\207140\remote```
+```[Your Steam installation folder]\userdata\[Your Steam 3 ID]\207140\remote```
 
 When testing your map files, you need to restart the game to see changes made to map files
 ## Simple Script
